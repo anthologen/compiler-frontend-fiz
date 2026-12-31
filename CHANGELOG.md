@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.1](https://github.com/formulavize/compiler-frontend-fiz/compare/v1.0.0...v1.0.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* **ci:** add npm publish ci and trigger initial publish ([686d1c5](https://github.com/formulavize/compiler-frontend-fiz/commit/686d1c5230efade0abb8ec3b6c5f4ace4b2165a3))
+* update lang-fiz for highlighting fix ([f904a6b](https://github.com/formulavize/compiler-frontend-fiz/commit/f904a6b799d69c34dcb7e95de1a8eeaf9f01ed18))
+
 ## 1.0.0 (2026-11-14)
 
 
