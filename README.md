@@ -1,5 +1,7 @@
 # compiler-frontend-fiz
 
+[![npm version](https://img.shields.io/npm/v/@formulavize/compiler-frontend-fiz)](https://www.npmjs.com/package/@formulavize/compiler-frontend-fiz)
+
 Compiler frontend for the **fiz** language that turns fiz recipe source code
 into a normalized AST and then into a DAG, collecting diagnostics along the way.
 It is not responsible for drawing the DAG.
